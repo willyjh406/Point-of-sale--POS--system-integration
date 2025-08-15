@@ -264,7 +264,6 @@
     (ok true)
   )
 )
-
 ;; Deactivate product
 (define-public (deactivate-product (product-id uint))
   (let
