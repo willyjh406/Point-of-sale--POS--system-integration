@@ -287,7 +287,6 @@
 (define-read-only (get-product (product-id uint))
   (map-get? products { product-id: product-id })
 )
-
 ;; Get transaction details
 (define-read-only (get-transaction (transaction-id uint))
   (map-get? transactions { transaction-id: transaction-id })
