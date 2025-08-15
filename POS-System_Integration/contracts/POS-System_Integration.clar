@@ -118,7 +118,6 @@
     (ok product-id)
   )
 )
-
 ;; Update product information
 (define-public (update-product
   (product-id uint)
