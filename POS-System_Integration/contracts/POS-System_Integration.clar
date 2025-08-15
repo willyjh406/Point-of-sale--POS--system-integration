@@ -335,7 +335,6 @@
     )
   )
 )
-
 ;; Get product sales summary
 (define-read-only (get-sales-summary (product-id uint))
   (map-get? product-sales-summary { product-id: product-id })
