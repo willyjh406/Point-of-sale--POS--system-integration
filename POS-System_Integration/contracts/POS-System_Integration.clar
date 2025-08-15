@@ -251,7 +251,6 @@
     (ok true)
   )
 )
-
 ;; Remove cashier authorization
 (define-public (remove-cashier (cashier principal))
   (begin
