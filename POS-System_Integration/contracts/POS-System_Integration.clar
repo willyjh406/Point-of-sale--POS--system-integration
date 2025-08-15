@@ -144,7 +144,6 @@
     (ok true)
   )
 )
-
 ;; Restock inventory
 (define-public (restock-product (product-id uint) (quantity uint))
   (let
