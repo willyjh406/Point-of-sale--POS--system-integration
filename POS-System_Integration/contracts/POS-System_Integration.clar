@@ -323,7 +323,6 @@
     )
   )
 )
-
 ;; Check if user is authorized cashier
 (define-read-only (is-authorized-cashier (cashier principal))
   (let
