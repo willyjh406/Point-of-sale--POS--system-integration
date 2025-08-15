@@ -163,7 +163,6 @@
     (ok (+ (get stock-quantity product) quantity))
   )
 )
-
 ;; Process a sale
 (define-public (process-sale 
   (product-id uint) 
